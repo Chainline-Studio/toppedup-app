@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" alt="ToppedUp app icon">
+  <img src="assets/icon.png" width="120" height="120" alt="ToppedUp app icon">
 </p>
 
 <h1 align="center">ToppedUp</h1>
